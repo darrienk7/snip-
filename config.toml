@@ -1,0 +1,23 @@
+# snip++ settings
+
+# Everything under [codex] is passed to the Codex CLI as `-c key=value` on every run.
+# Codex runs with its own home folder (.codex/ in this project), so your global
+# ~/.codex config, MCP servers, plugins, skills, memories and AGENTS.md are never used.
+[codex]
+# Fast answers, not deep reasoning.
+model_reasoning_effort = "low"
+# model = ""                          # uncomment to pick a model; Codex's default otherwise
+
+# Store the ChatGPT login in the OS keychain (Windows Credential Manager / macOS Keychain).
+cli_auth_credentials_store = "keyring"
+
+# No MCP servers and no AGENTS.md / project instructions.
+mcp_servers = {}
+project_doc_max_bytes = 0
+
+[codex.features]
+memories = false
+plugins = false
+
+[codex.history]
+persistence = "none"

@@ -1,6 +1,9 @@
 # User-saved snips and recordings
 saved/
 
+# snip++'s private Codex home (login state, caches)
+.codex/
+
 # Python
 __pycache__/
 *.py[cod]
