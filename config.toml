@@ -1,5 +1,10 @@
 # snip++ settings
 
+[hotkey]
+# Changed from the snip++ window. 1-3 keys held together, joined with "+",
+# e.g. "ctrl+shift+space", "f1", "a". "cmd" is the Windows key / Command key.
+snip = "rmb+lmb+space"
+
 # Everything under [codex] is passed to the Codex CLI as `-c key=value` on every run.
 # Codex runs with its own home folder (.codex/ in this project), so your global
 # ~/.codex config, MCP servers, plugins, skills, memories and AGENTS.md are never used.
