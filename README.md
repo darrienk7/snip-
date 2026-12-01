@@ -1,0 +1,1 @@
+Faster snipping tool multiplatform

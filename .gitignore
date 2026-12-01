@@ -1,0 +1,20 @@
+# User-saved snips and recordings
+saved/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environment
+.venv/
+
+# Packaging (PyInstaller / py2app)
+build/
+dist/
+*.spec
+
+# IDE / OS
+.idea/
+.DS_Store
+Thumbs.db
